@@ -1,0 +1,16 @@
+{
+  "name": "clusterflow-test-app",
+  "version": "1.0.0",
+  "description": "Test application for Clusterflow deployment",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "echo 'Build complete'"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
