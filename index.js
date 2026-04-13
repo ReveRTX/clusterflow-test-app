@@ -9,7 +9,7 @@ const COMMIT_SHA = process.env.COMMIT_SHA || 'unknown';
 app.get('/', (req, res) => {
   res.json({
     status: 'ok',
-    message: 'Clusterflow test app is running! (v1.1)',
+    message: 'Clusterflow test app is running! Testing full lifecycle (v2.0)',
     deployment: {
       pr_number: PR_NUMBER,
       branch: BRANCH,
