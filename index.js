@@ -9,7 +9,7 @@ const COMMIT_SHA = process.env.COMMIT_SHA || 'unknown';
 app.get('/', (req, res) => {
   res.json({
     status: 'ok',
-    message: 'Clusterflow - Complete Agent Test v2.0',
+    message: 'Clusterflow - Agent Fixed v3.0 (correct path)',
     deployment: {
       pr_number: PR_NUMBER,
       branch: BRANCH,
